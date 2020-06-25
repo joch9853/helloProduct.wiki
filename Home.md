@@ -27,6 +27,7 @@ table에 미리 넣은 데이터는 id 1-5는 computer, 6-10은 shoes category�
 ![ac1](https://user-images.githubusercontent.com/32640887/85724103-d77ea000-b72e-11ea-8460-db1b9ba0e9f8.PNG)
 ![ac2](https://user-images.githubusercontent.com/32640887/85724108-d8afcd00-b72e-11ea-9ada-0d7488b624bc.PNG)
 ![ac3](https://user-images.githubusercontent.com/32640887/85724109-d9486380-b72e-11ea-9e6b-caa2b7dc7ae9.PNG)
-![ac4](https://user-images.githubusercontent.com/32640887/85724113-d9e0fa00-b72e-11ea-8ef9-325395983f41.PNG)
 ![ac5](https://user-images.githubusercontent.com/32640887/85724114-da799080-b72e-11ea-9d10-c6b77b7e13d4.PNG)
-![ac6](https://user-images.githubusercontent.com/32640887/85724115-da799080-b72e-11ea-96fe-7b681935720f.PNG)
+![ac 12](https://user-images.githubusercontent.com/32640887/85725846-78ba2600-b730-11ea-9abf-b70daeb4549b.PNG)
+![ac13](https://user-images.githubusercontent.com/32640887/85725850-79eb5300-b730-11ea-8a05-a75a5f23359f.PNG)
+
